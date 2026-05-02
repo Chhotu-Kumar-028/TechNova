@@ -12,7 +12,7 @@
 Welcome to **TechNova**, a modern, fully responsive Single Page Application (SPA) built with React and Tailwind CSS. This platform serves as a professional educational portal featuring dynamic course routing, streamlined enrollment flows, and a comprehensive structured layout.
 
 ## 🌐 Live Demo
-Experience the live application here: **[TechNova Live Demo on Vercel](https://tech-nova-seven-navy.vercel.app/)**
+Experience the live application here: **[https://tech-nova-seven-navy.vercel.app/](https://tech-nova-seven-navy.vercel.app/)**
 
 ## 📖 Table of Contents
 - [✨ Key Features](#-key-features)
