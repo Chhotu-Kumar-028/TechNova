@@ -1,31 +1,48 @@
-# Tech Mahindra - Educational Platform
+# 🚀 TechNova - Educational Platform
 
-A modern, fully responsive Single Page Application (SPA) built with React and Tailwind CSS. This platform serves as an educational portal featuring dynamic course routing, professional enrollment flows, and a comprehensive structured layout.
+<div align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</div>
 
-## 🚀 Live Demo
-*(Add your Vercel or Netlify link here)*
+<br />
+
+Welcome to **TechNova**, a modern, fully responsive Single Page Application (SPA) built with React and Tailwind CSS. This platform serves as a professional educational portal featuring dynamic course routing, streamlined enrollment flows, and a comprehensive structured layout.
+
+## 🌐 Live Demo
+Experience the live application here: **[TechNova Live Demo on Vercel](https://tech-nova-seven-navy.vercel.app/)**
+
+## 📖 Table of Contents
+- [✨ Key Features](#-key-features)
+- [🛠️ Technology Stack](#️-technology-stack)
+- [📂 Project Structure](#-project-structure)
+- [💻 Running Locally](#-running-locally)
+- [🤝 Contact](#-contact)
 
 ## ✨ Key Features
-- **Client-Side Routing:** Seamless navigation using `react-router-dom` with zero page reloads.
-- **Dynamic Content:** Specific detail pages for Web Development, Digital Marketing, and Ethical Hacking.
-- **Component Architecture:** Highly modular design featuring reusable components like `CourseCard`.
-- **Responsive Design:** Fully responsive layout built with Tailwind CSS, including a functional mobile hamburger menu.
-- **Enrollment Flow:** Integrated enrollment form with state management (`useState`) to capture user input.
-- **Modern UI/UX:** Premium hover effects, animated terminal logo (`react-icons`), typing animations (`react-typed`), and distinct page layouts.
+- **Client-Side Routing:** Seamless and lightning-fast navigation using `react-router-dom` with zero page reloads.
+- **Dynamic Content:** Specific detail pages for various tech courses including Web Development, Digital Marketing, and Ethical Hacking.
+- **Component Architecture:** Highly modular design featuring reusable components for scalable development.
+- **Responsive Design:** Fully responsive layout built with Tailwind CSS, including a functional mobile hamburger menu for optimal viewing on all devices.
+- **Enrollment Flow:** Integrated enrollment form with robust state management to securely capture user input.
+- **Modern UI/UX:** Premium hover effects, typing animations using `react-typed`, animated terminal logos, and distinct, visually appealing page layouts.
 
 ## 🛠️ Technology Stack
-- **Frontend Framework:** React (Vite)
-- **Styling:** Tailwind CSS
-- **Routing:** React Router v6 (`react-router-dom`)
+- **Frontend Framework:** React 19
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS v4
+- **Routing:** React Router v7 (`react-router-dom`)
 - **Icons & Animations:** `react-icons`, `react-typed`
 
 ## 📂 Project Structure
-```
+```text
 src/
-├── components/       # Reusable components (Header, Footer, CourseCard, Banner, etc.)
-├── pages/            # Distinct page views (Home, About, Enroll, Course Specific Pages, Footer Pages)
+├── components/       # Reusable UI components (Header, Footer, CourseCards, etc.)
+├── pages/            # Distinct page views (Home, About, Enroll, Course Specific Pages)
 ├── App.jsx           # Main application routing and layout wrapper
-└── main.jsx          # React DOM mounting
+└── main.jsx          # React DOM entry point
 ```
 
 ## 💻 Running Locally
@@ -34,7 +51,7 @@ To run this project on your local machine, follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-github-repo-url>
+   git clone https://github.com/Chhotu-Kumar-028/TechNova.git
    ```
 
 2. **Navigate to the project directory:**
@@ -54,6 +71,7 @@ To run this project on your local machine, follow these steps:
    *The application will typically run on `http://localhost:5173/`.*
 
 ## 🤝 Contact
-Designed and developed by *(Your Name)*.
-- **GitHub:** [Your GitHub Profile](https://github.com/yourusername)
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourusername)
+Designed and developed by **Chhotu Kumar**.
+- **GitHub:** [Chhotu-Kumar-028](https://github.com/Chhotu-Kumar-028)
+- **Live Demo:** [TechNova](https://tech-nova-seven-navy.vercel.app/)
+- **Repository:** [TechNova Repository](https://github.com/Chhotu-Kumar-028/TechNova)
